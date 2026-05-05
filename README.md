@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Sanjay 👋
 
-<!--
-**Sanjay-30-Kumaar/Sanjay-30-Kumaar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Support Engineer | Java Backend | Troubleshooting Specialist
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* Experience handling 30+ daily support tickets
+* Strong in debugging application & network issues
+* Skilled in API testing, log analysis, and issue resolution
+* Knowledge of Java, Spring Boot, and MySQL
+
+---
+
+## 🛠️ Core Skills
+
+* Incident Troubleshooting
+* REST API Debugging (Postman)
+* SQL Query Analysis
+* Log Analysis
+* SLA Management
+
+---
+
+## 📌 Support-Focused Projects
+
+### 🔧 API Troubleshooting Lab
+
+Simulated real-world API failures and debugging scenarios
+
+### 📊 Log Analysis System
+
+Analyzed logs to identify errors and improve system performance
+
+### 🧘 Yoga App Backend
+
+Handled backend APIs and database operations
+
+---
+
+## 📫 Contact
+
+📧 [sanjaykumaar916@gmail.com](mailto:sanjaykumaar916@gmail.com)
+🔗 LinkedIn: (www.linkedin.com/in/sanjay-kumaar-99b93a174)
+
+---
+
+⭐ Passionate about solving real-world technical issues
