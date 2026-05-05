@@ -23,19 +23,19 @@
 
 ---
 
-## 📌 Support-Focused Projects
+## 📌 Projects
 
-### 🔧 API Troubleshooting Lab
+### 🫁 LUNG CANCER DETECTION DEEP LEARNING TECHNIQUES
 
-Simulated real-world API failures and debugging scenarios
+Designed a CNN-based classification model for CT scan analysis (benign, malignant, normal)
 
-### 📊 Log Analysis System
+### 🧘 ONLINE YOGA TRAINING APPLICATION
 
-Analyzed logs to identify errors and improve system performance
+Designed and implemented RESTful backend services using Spring Boot
 
-### 🧘 Yoga App Backend
+### 🎉 BIRTHDAY EVENT MANAGEMENT
 
-Handled backend APIs and database operations
+Developed REST APIs to manage bookings, themes, and event customization workflows
 
 ---
 
